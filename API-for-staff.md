@@ -94,7 +94,7 @@ Response:
         "points_earned": 29
       }
     ]
-  },
+  }
 ]
 ```
 
