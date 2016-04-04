@@ -32,7 +32,99 @@ Response:
   {
     "email": "email1@buffalo.edu",
     "score": 50,
-    "submission_time": "2016-03-15T05:19:36.365Z"
+    "submission_time": "2016-03-15T05:19:36.365Z",
+    "tests": [
+      {
+        "name": "build",
+        "points_avail": 0,
+        "points_earned": 0
+      },
+      {
+        "name": "RW Lock Test 4",
+        "points_avail": 1,
+        "points_earned": 1
+      },
+      {
+        "name": "CV Test 5",
+        "points_avail": 1,
+        "points_earned": 1
+      },
+      {
+        "name": "CV Test 4",
+        "points_avail": 1,
+        "points_earned": 1
+      },
+      {
+        "name": "CV Test 3",
+        "points_avail": 1,
+        "points_earned": 1
+      },
+      {
+        "name": "Lock Test 2",
+        "points_avail": 1,
+        "points_earned": 1
+      },
+      {
+        "name": "Stoplight Test",
+        "points_avail": 10,
+        "points_earned": 10
+      },
+      {
+        "name": "RW Lock Test 5",
+        "points_avail": 1,
+        "points_earned": 1
+      },
+      {
+        "name": "CV Test 1",
+        "points_avail": 4,
+        "points_earned": 4
+      },
+      {
+        "name": "Kernel Boot",
+        "points_avail": 0,
+        "points_earned": 0
+      },
+      {
+        "name": "RW Lock Test 3",
+        "points_avail": 1,
+        "points_earned": 1
+      },
+      {
+        "name": "Lock Test 3",
+        "points_avail": 1,
+        "points_earned": 1
+      },
+      {
+        "name": "Lock Test 1",
+        "points_avail": 8,
+        "points_earned": 8
+      },
+      {
+        "name": "RW Lock Test 2",
+        "points_avail": 2,
+        "points_earned": 2
+      },
+      {
+        "name": "RW Lock Test 1",
+        "points_avail": 5,
+        "points_earned": 5
+      },
+      {
+        "name": "Whalemating Test",
+        "points_avail": 10,
+        "points_earned": 10
+      },
+      {
+        "name": "Semaphore Test",
+        "points_avail": 0,
+        "points_earned": 0
+      },
+      {
+        "name": "CV Test 2",
+        "points_avail": 3,
+        "points_earned": 3
+      }
+    ]
   },
   {
     "email": "email2@buffalo.edu",
