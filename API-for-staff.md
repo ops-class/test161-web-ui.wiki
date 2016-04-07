@@ -187,3 +187,9 @@ We can use the token of our [test161 web app](https://test161.ops-class.org/prof
 2. It's a staff.
 
 We may need to ask the staff its own email address to make sure the relationship of the staff and students.
+
+## Usage
+The server will look forward the `X-Auth-Token` field in the request header. So please set the field with your token like:
+```js
+"X-Auth-Token": "97f0ad9e24ca5e0408a269748d7fe0a0"
+```
