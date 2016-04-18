@@ -18,6 +18,7 @@ Body:
   "users": [
     {
       "email": "email1@buffalo.edu",
+      "group_size": 1,
       "deadline": "2016-03-29T15:12:26.365Z"
     },
     { "email": "email2@buffalo.edu" },
