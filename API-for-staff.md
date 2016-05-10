@@ -37,16 +37,19 @@ Response:
     "tests": [
       {
         "name": "build",
+        "id": "build.t",
         "points_avail": 0,
         "points_earned": 0
       },
       {
         "name": "Test 1",
+        "id": "tests/t1.t",
         "points_avail": 20,
         "points_earned": 20
       },
       {
         "name": "Test 2",
+        "id": "tests/t2.t",
         "points_avail": 30,
         "points_earned": 30
       }
@@ -59,16 +62,19 @@ Response:
     "tests": [
       {
         "name": "build",
+        "id": "build.t",
         "points_avail": 0,
         "points_earned": 0
       },
       {
         "name": "Test 1",
+        "id": "tests/t1.t",
         "points_avail": 20,
         "points_earned": 20
       },
       {
         "name": "Test 2",
+        "id": "tests/t2.t",
         "points_avail": 30,
         "points_earned": 29
       }
@@ -81,16 +87,19 @@ Response:
     "tests": [
       {
         "name": "build",
+        "id": "build.t",
         "points_avail": 0,
         "points_earned": 0
       },
       {
         "name": "Test 1",
+        "id": "tests/t1.t",
         "points_avail": 20,
         "points_earned": 19
       },
       {
         "name": "Test 2",
+        "id": "tests/t2.t",
         "points_avail": 30,
         "points_earned": 29
       }
