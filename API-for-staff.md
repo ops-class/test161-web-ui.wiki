@@ -10,7 +10,7 @@ But a lot existing http library don't provide `GET` with body, so we use `POST`.
 
 The endpoint should be: `https://test161.ops-class.org/api-v2/scores`
 
-Body:
+### Request Body
 ```json
 {
   "target": "asst1",
@@ -28,7 +28,7 @@ Body:
 }
 ```
 
-### Parameters
+#### Parameters
 
 The `target` and `users` fields are required.
 `target` -> target name
@@ -40,7 +40,7 @@ The `deadline`, `version` are optional.
 
 More details can found from [this file](https://github.com/ops-class/test161-web-ui/blob/master/app/src/server/restful/schema/score.js#L34).
 
-Response:
+### Response
 ```json
 [
   {
