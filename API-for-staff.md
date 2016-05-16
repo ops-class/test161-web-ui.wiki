@@ -14,6 +14,7 @@ Body:
 ```json
 {
   "target": "asst1",
+  "version": 1,
   "deadline": "2016-03-16T15:12:26.365Z",
   "users": [
     {
@@ -26,6 +27,18 @@ Body:
   ]
 }
 ```
+
+### Parameters
+
+The `target` and `users` fields are required.
+`target` -> target name
+`users` -> users
+
+The `deadline`, `version` are optional.
+`deadline` -> deadline for the target you queried, you can specific deadline for each user
+`version` -> target version, you may need this if you have multiple stage target
+
+More details can found from [this file](https://github.com/ops-class/test161-web-ui/blob/master/app/src/server/restful/schema/score.js#L34).
 
 Response:
 ```json
